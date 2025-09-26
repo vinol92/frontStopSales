@@ -1,0 +1,18 @@
+// app global css in SCSS form
+// app global css in SCSS form
+@import 'quasar/src/css/index.sass';
+
+@font-face {
+  font-family: inclusive;
+  src: url(./fonts/InclusiveSans-Regular.woff2);
+}
+
+@font-face {
+  font-family: dyslexic;
+  src: url(./fonts/OpenDyslexic-Regular.woff2);
+}
+
+// declare a class which applies it
+body {
+  font-family: "Inclusive";
+}
